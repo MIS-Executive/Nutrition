@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NutriSnap & Edit",
+  "description": "An intelligent food analyzer that calculates nutritional values from photos and allows creative AI-powered image editing.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
